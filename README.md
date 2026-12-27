@@ -45,7 +45,6 @@ Il modello dà il giudizio corretto in **54 casi su 60 (90%)**.
 | REFUTES | 17 su 20 |
 | NOT ENOUGH INFO | 19 su 20 |
 
-![Etichetta corretta e risposta del modello](risultati/confusione_finale.png)
 
 Nessuno dei sei errori nasce da un conto sbagliato. Il più chiaro riguarda la
 disoccupazione, che passa dall'8,1% al 6,1%: il modello calcola bene i 2 punti di

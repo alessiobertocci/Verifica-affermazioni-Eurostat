@@ -1,0 +1,384 @@
+﻿id;gruppo;forma;affermazione;evidenza;etichetta;dati_mancanti
+F01;finale;andamento;Il tasso di disoccupazione in Italia è sceso ogni anno tra il 2021 e il 2025.;"Fonte: Eurostat. Tasso di disoccupazione, 15-74 anni (% della forza lavoro).
+Italia: 2018: 10.6; 2019: 9.9; 2020: 9.3; 2021: 9.5; 2022: 8.1; 2023: 7.7; 2024: 6.5; 2025: 6.1
+Francia: 2018: 9.1; 2019: 8.5; 2020: 8.1; 2021: 7.9; 2022: 7.3; 2023: 7.4; 2024: 7.4; 2025: 7.7
+Spagna: 2018: 15.3; 2019: 14.1; 2020: 15.5; 2021: 14.9; 2022: 13.0; 2023: 12.2; 2024: 11.4; 2025: 10.5
+Media UE: 2018: 7.4; 2019: 6.8; 2020: 7.2; 2021: 7.1; 2022: 6.2; 2023: 6.1; 2024: 6.0; 2025: 6.0";SUPPORTS;
+F02;finale;andamento;Dal 2020 al 2025 il tasso di occupazione italiano è cresciuto ogni anno.;"Fonte: Eurostat. Tasso di occupazione, 20-64 anni (% della popolazione).
+Italia: 2018: 63.0; 2019: 63.5; 2020: 61.9; 2021: 62.7; 2022: 64.8; 2023: 66.3; 2024: 67.1; 2025: 67.6
+Germania: 2018: 79.0; 2019: 79.7; 2020: 78.3; 2021: 79.6; 2022: 80.8; 2023: 81.1; 2024: 81.1; 2025: 81.1
+Francia: 2018: 71.9; 2019: 72.2; 2020: 72.0; 2021: 73.1; 2022: 74.0; 2023: 74.3; 2024: 75.0; 2025: 75.4
+Media UE: 2018: 71.9; 2019: 72.7; 2020: 71.7; 2021: 73.0; 2022: 74.6; 2023: 75.3; 2024: 75.8; 2025: 76.1";SUPPORTS;
+F03;finale;andamento;La disoccupazione giovanile italiana è calata senza interruzioni dal 2020 al 2024.;"Fonte: Eurostat. Tasso di disoccupazione giovanile, 15-24 anni (% della forza lavoro).
+Italia: 2018: 32.2; 2019: 29.2; 2020: 29.8; 2021: 29.7; 2022: 23.7; 2023: 22.7; 2024: 20.3; 2025: 20.6
+Spagna: 2018: 34.3; 2019: 32.5; 2020: 38.3; 2021: 35.0; 2022: 29.7; 2023: 28.7; 2024: 26.5; 2025: 24.9
+Grecia: 2018: 41.2; 2019: 37.5; 2020: 38.0; 2021: 35.5; 2022: 31.4; 2023: 26.7; 2024: 22.5; 2025: 19.1
+Media UE: 2018: 16.7; 2019: 15.7; 2020: 17.6; 2021: 16.7; 2022: 14.6; 2023: 14.6; 2024: 15.0; 2025: 15.2";SUPPORTS;
+F04;finale;andamento;Il debito pubblico italiano in rapporto al PIL è diminuito ogni anno tra il 2020 e il 2023.;"Fonte: Eurostat. Debito pubblico (% del PIL).
+Italia: 2018: 134.5; 2019: 134.2; 2020: 154.7; 2021: 146.1; 2022: 138.4; 2023: 134.0; 2024: 134.3; 2025: 136.7
+Francia: 2018: 98.5; 2019: 98.2; 2020: 114.9; 2021: 112.8; 2022: 111.4; 2023: 109.5; 2024: 112.6; 2025: 115.7
+Germania: 2018: 60.5; 2019: 58.3; 2020: 67.5; 2021: 67.4; 2022: 64.1; 2023: 61.8; 2024: 61.4; 2025: 62.8
+Media UE: 2018: 79.4; 2019: 77.4; 2020: 89.4; 2021: 86.6; 2022: 82.3; 2023: 80.3; 2024: 80.3; 2025: 81.5";SUPPORTS;
+F05;finale;andamento;Tra il 2020 e il 2022 l'inflazione in Italia è aumentata di anno in anno.;"Fonte: Eurostat. Inflazione media annua (variazione % dei prezzi rispetto all'anno precedente).
+Italia: 2018: 1.2; 2019: 0.6; 2020: -0.1; 2021: 1.9; 2022: 8.7; 2023: 5.9; 2024: 1.1; 2025: 1.7
+Germania: 2018: 1.9; 2019: 1.4; 2020: 0.4; 2021: 3.2; 2022: 8.7; 2023: 6.0; 2024: 2.5; 2025: 2.3
+Spagna: 2018: 1.7; 2019: 0.8; 2020: -0.3; 2021: 3.0; 2022: 8.3; 2023: 3.4; 2024: 2.9; 2025: 2.7
+Media UE: 2018: 1.8; 2019: 1.4; 2020: 0.7; 2021: 2.9; 2022: 9.2; 2023: 6.4; 2024: 2.6; 2025: 2.5";SUPPORTS;
+F06;finale;andamento;Il tasso di disoccupazione italiano è sceso ogni anno dal 2018 al 2025.;"Fonte: Eurostat. Tasso di disoccupazione, 15-74 anni (% della forza lavoro).
+Italia: 2018: 10.6; 2019: 9.9; 2020: 9.3; 2021: 9.5; 2022: 8.1; 2023: 7.7; 2024: 6.5; 2025: 6.1
+Germania: 2018: 3.2; 2019: 2.9; 2020: 3.6; 2021: 3.6; 2022: 3.1; 2023: 3.1; 2024: 3.5; 2025: 3.8
+Grecia: 2018: 19.7; 2019: 17.9; 2020: 17.6; 2021: 14.7; 2022: 12.5; 2023: 11.1; 2024: 10.1; 2025: 8.9
+Media UE: 2018: 7.4; 2019: 6.8; 2020: 7.2; 2021: 7.1; 2022: 6.2; 2023: 6.1; 2024: 6.0; 2025: 6.0";REFUTES;
+F07;finale;andamento;In Italia il tasso di occupazione è aumentato ogni anno tra il 2018 e il 2025.;"Fonte: Eurostat. Tasso di occupazione, 20-64 anni (% della popolazione).
+Italia: 2018: 63.0; 2019: 63.5; 2020: 61.9; 2021: 62.7; 2022: 64.8; 2023: 66.3; 2024: 67.1; 2025: 67.6
+Spagna: 2018: 67.0; 2019: 68.0; 2020: 65.7; 2021: 67.5; 2022: 69.3; 2023: 70.5; 2024: 71.4; 2025: 72.4
+Portogallo: 2018: 74.6; 2019: 75.4; 2020: 73.9; 2021: 75.5; 2022: 77.1; 2023: 78.0; 2024: 78.5; 2025: 79.6
+Media UE: 2018: 71.9; 2019: 72.7; 2020: 71.7; 2021: 73.0; 2022: 74.6; 2023: 75.3; 2024: 75.8; 2025: 76.1";REFUTES;
+F08;finale;andamento;La disoccupazione giovanile in Italia è diminuita senza interruzioni dal 2020 al 2025.;"Fonte: Eurostat. Tasso di disoccupazione giovanile, 15-24 anni (% della forza lavoro).
+Italia: 2018: 32.2; 2019: 29.2; 2020: 29.8; 2021: 29.7; 2022: 23.7; 2023: 22.7; 2024: 20.3; 2025: 20.6
+Francia: 2018: 22.1; 2019: 20.8; 2020: 21.6; 2021: 18.9; 2022: 17.4; 2023: 17.3; 2024: 18.8; 2025: 19.8
+Portogallo: 2018: 20.2; 2019: 18.4; 2020: 22.4; 2021: 23.4; 2022: 19.2; 2023: 20.5; 2024: 21.6; 2025: 19.5
+Media UE: 2018: 16.7; 2019: 15.7; 2020: 17.6; 2021: 16.7; 2022: 14.6; 2023: 14.6; 2024: 15.0; 2025: 15.2";REFUTES;
+F09;finale;andamento;Tra il 2018 e il 2021 il debito pubblico italiano in rapporto al PIL è cresciuto ogni anno.;"Fonte: Eurostat. Debito pubblico (% del PIL).
+Italia: 2018: 134.5; 2019: 134.2; 2020: 154.7; 2021: 146.1; 2022: 138.4; 2023: 134.0; 2024: 134.3; 2025: 136.7
+Spagna: 2018: 99.8; 2019: 97.7; 2020: 119.3; 2021: 115.7; 2022: 109.3; 2023: 105.3; 2024: 101.4; 2025: 100.5
+Grecia: 2018: 189.0; 2019: 183.2; 2020: 209.4; 2021: 197.3; 2022: 177.8; 2023: 164.0; 2024: 153.5; 2025: 145.4
+Media UE: 2018: 79.4; 2019: 77.4; 2020: 89.4; 2021: 86.6; 2022: 82.3; 2023: 80.3; 2024: 80.3; 2025: 81.5";REFUTES;
+F10;finale;andamento;La crescita del PIL reale italiano ha rallentato ogni anno tra il 2021 e il 2025.;"Fonte: Eurostat. Crescita del PIL reale (variazione % rispetto all'anno precedente).
+Italia: 2018: 1.0; 2019: 0.6; 2020: -8.7; 2021: 9.2; 2022: 4.9; 2023: 1.0; 2024: 1.1; 2025: 0.6
+Germania: 2018: 1.2; 2019: 1.1; 2020: -4.0; 2021: 4.0; 2022: 1.9; 2023: -1.0; 2024: 0.0; 2025: 0.2
+Francia: 2018: 1.6; 2019: 2.0; 2020: -7.4; 2021: 6.9; 2022: 2.7; 2023: 1.6; 2024: 1.5; 2025: 0.8
+Media UE: 2018: 2.1; 2019: 1.9; 2020: -5.5; 2021: 6.4; 2022: 3.6; 2023: 0.4; 2024: 1.4; 2025: 1.4";REFUTES;
+F11;finale;andamento;Il tasso di disoccupazione in Italia è sceso ogni anno tra il 2015 e il 2020.;"Fonte: Eurostat. Tasso di disoccupazione, 15-74 anni (% della forza lavoro).
+Italia: 2018: 10.6; 2019: 9.9; 2020: 9.3; 2021: 9.5; 2022: 8.1; 2023: 7.7; 2024: 6.5; 2025: 6.1
+Spagna: 2018: 15.3; 2019: 14.1; 2020: 15.5; 2021: 14.9; 2022: 13.0; 2023: 12.2; 2024: 11.4; 2025: 10.5
+Portogallo: 2018: 7.2; 2019: 6.6; 2020: 7.1; 2021: 6.7; 2022: 6.2; 2023: 6.5; 2024: 6.5; 2025: 6.0
+Media UE: 2018: 7.4; 2019: 6.8; 2020: 7.2; 2021: 7.1; 2022: 6.2; 2023: 6.1; 2024: 6.0; 2025: 6.0";NOT ENOUGH INFO;2015 2016 2017
+F12;finale;andamento;Il tasso di occupazione italiano è cresciuto ogni anno dal 2015 al 2019.;"Fonte: Eurostat. Tasso di occupazione, 20-64 anni (% della popolazione).
+Italia: 2018: 63.0; 2019: 63.5; 2020: 61.9; 2021: 62.7; 2022: 64.8; 2023: 66.3; 2024: 67.1; 2025: 67.6
+Francia: 2018: 71.9; 2019: 72.2; 2020: 72.0; 2021: 73.1; 2022: 74.0; 2023: 74.3; 2024: 75.0; 2025: 75.4
+Grecia: 2018: 59.0; 2019: 60.8; 2020: 58.3; 2021: 62.6; 2022: 66.3; 2023: 67.4; 2024: 69.3; 2025: 71.0
+Media UE: 2018: 71.9; 2019: 72.7; 2020: 71.7; 2021: 73.0; 2022: 74.6; 2023: 75.3; 2024: 75.8; 2025: 76.1";NOT ENOUGH INFO;2015 2016 2017
+F13;finale;andamento;La disoccupazione femminile in Italia è diminuita ogni anno tra il 2021 e il 2025.;"Fonte: Eurostat. Tasso di disoccupazione, 15-74 anni (% della forza lavoro).
+Italia: 2018: 10.6; 2019: 9.9; 2020: 9.3; 2021: 9.5; 2022: 8.1; 2023: 7.7; 2024: 6.5; 2025: 6.1
+Germania: 2018: 3.2; 2019: 2.9; 2020: 3.6; 2021: 3.6; 2022: 3.1; 2023: 3.1; 2024: 3.5; 2025: 3.8
+Francia: 2018: 9.1; 2019: 8.5; 2020: 8.1; 2021: 7.9; 2022: 7.3; 2023: 7.4; 2024: 7.4; 2025: 7.7
+Media UE: 2018: 7.4; 2019: 6.8; 2020: 7.2; 2021: 7.1; 2022: 6.2; 2023: 6.1; 2024: 6.0; 2025: 6.0";NOT ENOUGH INFO;disoccupazione_femminile
+F14;finale;andamento;Tra il 2020 e il 2023 il debito pubblico italiano in euro è diminuito ogni anno.;"Fonte: Eurostat. Debito pubblico (% del PIL).
+Italia: 2018: 134.5; 2019: 134.2; 2020: 154.7; 2021: 146.1; 2022: 138.4; 2023: 134.0; 2024: 134.3; 2025: 136.7
+Germania: 2018: 60.5; 2019: 58.3; 2020: 67.5; 2021: 67.4; 2022: 64.1; 2023: 61.8; 2024: 61.4; 2025: 62.8
+Spagna: 2018: 99.8; 2019: 97.7; 2020: 119.3; 2021: 115.7; 2022: 109.3; 2023: 105.3; 2024: 101.4; 2025: 100.5
+Media UE: 2018: 79.4; 2019: 77.4; 2020: 89.4; 2021: 86.6; 2022: 82.3; 2023: 80.3; 2024: 80.3; 2025: 81.5";NOT ENOUGH INFO;debito_in_euro
+F15;finale;andamento;L'inflazione in Italia è scesa ogni anno tra il 2022 e il 2024.;"Fonte: Eurostat. Inflazione media annua (variazione % dei prezzi rispetto all'anno precedente).
+Germania: 2018: 1.9; 2019: 1.4; 2020: 0.4; 2021: 3.2; 2022: 8.7; 2023: 6.0; 2024: 2.5; 2025: 2.3
+Francia: 2018: 2.1; 2019: 1.3; 2020: 0.5; 2021: 2.1; 2022: 5.9; 2023: 5.7; 2024: 2.3; 2025: 0.9
+Spagna: 2018: 1.7; 2019: 0.8; 2020: -0.3; 2021: 3.0; 2022: 8.3; 2023: 3.4; 2024: 2.9; 2025: 2.7
+Media UE: 2018: 1.8; 2019: 1.4; 2020: 0.7; 2021: 2.9; 2022: 9.2; 2023: 6.4; 2024: 2.6; 2025: 2.5";NOT ENOUGH INFO;IT
+F16;finale;confronto;Nel 2025 l'Italia aveva il tasso di occupazione più basso tra Italia, Germania, Francia, Spagna e Grecia.;"Fonte: Eurostat. Tasso di occupazione, 20-64 anni (% della popolazione).
+Italia: 2018: 63.0; 2019: 63.5; 2020: 61.9; 2021: 62.7; 2022: 64.8; 2023: 66.3; 2024: 67.1; 2025: 67.6
+Germania: 2018: 79.0; 2019: 79.7; 2020: 78.3; 2021: 79.6; 2022: 80.8; 2023: 81.1; 2024: 81.1; 2025: 81.1
+Francia: 2018: 71.9; 2019: 72.2; 2020: 72.0; 2021: 73.1; 2022: 74.0; 2023: 74.3; 2024: 75.0; 2025: 75.4
+Spagna: 2018: 67.0; 2019: 68.0; 2020: 65.7; 2021: 67.5; 2022: 69.3; 2023: 70.5; 2024: 71.4; 2025: 72.4
+Grecia: 2018: 59.0; 2019: 60.8; 2020: 58.3; 2021: 62.6; 2022: 66.3; 2023: 67.4; 2024: 69.3; 2025: 71.0";SUPPORTS;
+F17;finale;confronto;Nel 2025 il debito pubblico in rapporto al PIL era più alto in Italia che in Francia, Spagna e Portogallo.;"Fonte: Eurostat. Debito pubblico (% del PIL).
+Italia: 2018: 134.5; 2019: 134.2; 2020: 154.7; 2021: 146.1; 2022: 138.4; 2023: 134.0; 2024: 134.3; 2025: 136.7
+Francia: 2018: 98.5; 2019: 98.2; 2020: 114.9; 2021: 112.8; 2022: 111.4; 2023: 109.5; 2024: 112.6; 2025: 115.7
+Spagna: 2018: 99.8; 2019: 97.7; 2020: 119.3; 2021: 115.7; 2022: 109.3; 2023: 105.3; 2024: 101.4; 2025: 100.5
+Portogallo: 2018: 121.1; 2019: 116.1; 2020: 134.1; 2021: 123.9; 2022: 111.2; 2023: 96.9; 2024: 93.0; 2025: 89.2
+Media UE: 2018: 79.4; 2019: 77.4; 2020: 89.4; 2021: 86.6; 2022: 82.3; 2023: 80.3; 2024: 80.3; 2025: 81.5";SUPPORTS;
+F18;finale;confronto;Nel 2024 l'inflazione italiana era inferiore alla media dell'Unione europea.;"Fonte: Eurostat. Inflazione media annua (variazione % dei prezzi rispetto all'anno precedente).
+Italia: 2018: 1.2; 2019: 0.6; 2020: -0.1; 2021: 1.9; 2022: 8.7; 2023: 5.9; 2024: 1.1; 2025: 1.7
+Francia: 2018: 2.1; 2019: 1.3; 2020: 0.5; 2021: 2.1; 2022: 5.9; 2023: 5.7; 2024: 2.3; 2025: 0.9
+Germania: 2018: 1.9; 2019: 1.4; 2020: 0.4; 2021: 3.2; 2022: 8.7; 2023: 6.0; 2024: 2.5; 2025: 2.3
+Media UE: 2018: 1.8; 2019: 1.4; 2020: 0.7; 2021: 2.9; 2022: 9.2; 2023: 6.4; 2024: 2.6; 2025: 2.5";SUPPORTS;
+F19;finale;confronto;Nel 2021 il PIL reale italiano è cresciuto più della media dell'Unione europea.;"Fonte: Eurostat. Crescita del PIL reale (variazione % rispetto all'anno precedente).
+Italia: 2018: 1.0; 2019: 0.6; 2020: -8.7; 2021: 9.2; 2022: 4.9; 2023: 1.0; 2024: 1.1; 2025: 0.6
+Germania: 2018: 1.2; 2019: 1.1; 2020: -4.0; 2021: 4.0; 2022: 1.9; 2023: -1.0; 2024: 0.0; 2025: 0.2
+Spagna: 2018: 2.4; 2019: 2.0; 2020: -10.9; 2021: 6.7; 2022: 6.4; 2023: 2.4; 2024: 3.7; 2025: 2.6
+Media UE: 2018: 2.1; 2019: 1.9; 2020: -5.5; 2021: 6.4; 2022: 3.6; 2023: 0.4; 2024: 1.4; 2025: 1.4";SUPPORTS;
+F20;finale;confronto;Nel 2025 la disoccupazione giovanile era più alta in Italia che in Francia.;"Fonte: Eurostat. Tasso di disoccupazione giovanile, 15-24 anni (% della forza lavoro).
+Italia: 2018: 32.2; 2019: 29.2; 2020: 29.8; 2021: 29.7; 2022: 23.7; 2023: 22.7; 2024: 20.3; 2025: 20.6
+Francia: 2018: 22.1; 2019: 20.8; 2020: 21.6; 2021: 18.9; 2022: 17.4; 2023: 17.3; 2024: 18.8; 2025: 19.8
+Spagna: 2018: 34.3; 2019: 32.5; 2020: 38.3; 2021: 35.0; 2022: 29.7; 2023: 28.7; 2024: 26.5; 2025: 24.9
+Media UE: 2018: 16.7; 2019: 15.7; 2020: 17.6; 2021: 16.7; 2022: 14.6; 2023: 14.6; 2024: 15.0; 2025: 15.2";SUPPORTS;
+F21;finale;confronto;Nel 2025 il tasso di disoccupazione italiano era inferiore alla media dell'Unione europea.;"Fonte: Eurostat. Tasso di disoccupazione, 15-74 anni (% della forza lavoro).
+Italia: 2018: 10.6; 2019: 9.9; 2020: 9.3; 2021: 9.5; 2022: 8.1; 2023: 7.7; 2024: 6.5; 2025: 6.1
+Francia: 2018: 9.1; 2019: 8.5; 2020: 8.1; 2021: 7.9; 2022: 7.3; 2023: 7.4; 2024: 7.4; 2025: 7.7
+Spagna: 2018: 15.3; 2019: 14.1; 2020: 15.5; 2021: 14.9; 2022: 13.0; 2023: 12.2; 2024: 11.4; 2025: 10.5
+Media UE: 2018: 7.4; 2019: 6.8; 2020: 7.2; 2021: 7.1; 2022: 6.2; 2023: 6.1; 2024: 6.0; 2025: 6.0";REFUTES;
+F22;finale;confronto;Nel 2025 l'Italia aveva la disoccupazione giovanile più alta tra Italia, Francia, Portogallo e Svezia.;"Fonte: Eurostat. Tasso di disoccupazione giovanile, 15-24 anni (% della forza lavoro).
+Italia: 2018: 32.2; 2019: 29.2; 2020: 29.8; 2021: 29.7; 2022: 23.7; 2023: 22.7; 2024: 20.3; 2025: 20.6
+Francia: 2018: 22.1; 2019: 20.8; 2020: 21.6; 2021: 18.9; 2022: 17.4; 2023: 17.3; 2024: 18.8; 2025: 19.8
+Portogallo: 2018: 20.2; 2019: 18.4; 2020: 22.4; 2021: 23.4; 2022: 19.2; 2023: 20.5; 2024: 21.6; 2025: 19.5
+Svezia: 2018: 16.8; 2019: 19.3; 2020: 23.6; 2021: 24.7; 2022: 21.7; 2023: 22.1; 2024: 24.3; 2025: 24.3
+Media UE: 2018: 16.7; 2019: 15.7; 2020: 17.6; 2021: 16.7; 2022: 14.6; 2023: 14.6; 2024: 15.0; 2025: 15.2";REFUTES;
+F23;finale;confronto;Nel 2020 il debito pubblico in rapporto al PIL era più alto in Italia che in Grecia, Spagna e Portogallo.;"Fonte: Eurostat. Debito pubblico (% del PIL).
+Italia: 2018: 134.5; 2019: 134.2; 2020: 154.7; 2021: 146.1; 2022: 138.4; 2023: 134.0; 2024: 134.3; 2025: 136.7
+Grecia: 2018: 189.0; 2019: 183.2; 2020: 209.4; 2021: 197.3; 2022: 177.8; 2023: 164.0; 2024: 153.5; 2025: 145.4
+Spagna: 2018: 99.8; 2019: 97.7; 2020: 119.3; 2021: 115.7; 2022: 109.3; 2023: 105.3; 2024: 101.4; 2025: 100.5
+Portogallo: 2018: 121.1; 2019: 116.1; 2020: 134.1; 2021: 123.9; 2022: 111.2; 2023: 96.9; 2024: 93.0; 2025: 89.2
+Media UE: 2018: 79.4; 2019: 77.4; 2020: 89.4; 2021: 86.6; 2022: 82.3; 2023: 80.3; 2024: 80.3; 2025: 81.5";REFUTES;
+F24;finale;confronto;Nel 2025 il PIL reale è cresciuto più in Italia che in Francia.;"Fonte: Eurostat. Crescita del PIL reale (variazione % rispetto all'anno precedente).
+Italia: 2018: 1.0; 2019: 0.6; 2020: -8.7; 2021: 9.2; 2022: 4.9; 2023: 1.0; 2024: 1.1; 2025: 0.6
+Francia: 2018: 1.6; 2019: 2.0; 2020: -7.4; 2021: 6.9; 2022: 2.7; 2023: 1.6; 2024: 1.5; 2025: 0.8
+Germania: 2018: 1.2; 2019: 1.1; 2020: -4.0; 2021: 4.0; 2022: 1.9; 2023: -1.0; 2024: 0.0; 2025: 0.2
+Media UE: 2018: 2.1; 2019: 1.9; 2020: -5.5; 2021: 6.4; 2022: 3.6; 2023: 0.4; 2024: 1.4; 2025: 1.4";REFUTES;
+F25;finale;confronto;Nel 2025 l'Italia aveva l'inflazione più bassa tra Italia, Germania, Francia e Spagna.;"Fonte: Eurostat. Inflazione media annua (variazione % dei prezzi rispetto all'anno precedente).
+Italia: 2018: 1.2; 2019: 0.6; 2020: -0.1; 2021: 1.9; 2022: 8.7; 2023: 5.9; 2024: 1.1; 2025: 1.7
+Germania: 2018: 1.9; 2019: 1.4; 2020: 0.4; 2021: 3.2; 2022: 8.7; 2023: 6.0; 2024: 2.5; 2025: 2.3
+Francia: 2018: 2.1; 2019: 1.3; 2020: 0.5; 2021: 2.1; 2022: 5.9; 2023: 5.7; 2024: 2.3; 2025: 0.9
+Spagna: 2018: 1.7; 2019: 0.8; 2020: -0.3; 2021: 3.0; 2022: 8.3; 2023: 3.4; 2024: 2.9; 2025: 2.7
+Media UE: 2018: 1.8; 2019: 1.4; 2020: 0.7; 2021: 2.9; 2022: 9.2; 2023: 6.4; 2024: 2.6; 2025: 2.5";REFUTES;
+F26;finale;confronto;Nel 2025 l'Italia aveva il tasso di occupazione più basso di tutta l'Unione europea.;"Fonte: Eurostat. Tasso di occupazione, 20-64 anni (% della popolazione).
+Italia: 2018: 63.0; 2019: 63.5; 2020: 61.9; 2021: 62.7; 2022: 64.8; 2023: 66.3; 2024: 67.1; 2025: 67.6
+Germania: 2018: 79.0; 2019: 79.7; 2020: 78.3; 2021: 79.6; 2022: 80.8; 2023: 81.1; 2024: 81.1; 2025: 81.1
+Spagna: 2018: 67.0; 2019: 68.0; 2020: 65.7; 2021: 67.5; 2022: 69.3; 2023: 70.5; 2024: 71.4; 2025: 72.4
+Portogallo: 2018: 74.6; 2019: 75.4; 2020: 73.9; 2021: 75.5; 2022: 77.1; 2023: 78.0; 2024: 78.5; 2025: 79.6
+Media UE: 2018: 71.9; 2019: 72.7; 2020: 71.7; 2021: 73.0; 2022: 74.6; 2023: 75.3; 2024: 75.8; 2025: 76.1";NOT ENOUGH INFO;AT BE BG CY CZ DK EE EL FI FR HR HU IE LT LU LV MT NL PL RO SE SI SK
+F27;finale;confronto;Nel 2024 l'inflazione italiana era la più bassa di tutta l'Unione europea.;"Fonte: Eurostat. Inflazione media annua (variazione % dei prezzi rispetto all'anno precedente).
+Italia: 2018: 1.2; 2019: 0.6; 2020: -0.1; 2021: 1.9; 2022: 8.7; 2023: 5.9; 2024: 1.1; 2025: 1.7
+Germania: 2018: 1.9; 2019: 1.4; 2020: 0.4; 2021: 3.2; 2022: 8.7; 2023: 6.0; 2024: 2.5; 2025: 2.3
+Francia: 2018: 2.1; 2019: 1.3; 2020: 0.5; 2021: 2.1; 2022: 5.9; 2023: 5.7; 2024: 2.3; 2025: 0.9
+Grecia: 2018: 0.8; 2019: 0.5; 2020: -1.3; 2021: 0.6; 2022: 9.3; 2023: 4.2; 2024: 3.0; 2025: 2.9
+Media UE: 2018: 1.8; 2019: 1.4; 2020: 0.7; 2021: 2.9; 2022: 9.2; 2023: 6.4; 2024: 2.6; 2025: 2.5";NOT ENOUGH INFO;AT BE BG CY CZ DK EE ES FI HR HU IE LT LU LV MT NL PL PT RO SE SI SK
+F28;finale;confronto;Nel 2021 il PIL reale è cresciuto più in Italia che in Grecia e in Spagna.;"Fonte: Eurostat. Crescita del PIL reale (variazione % rispetto all'anno precedente).
+Italia: 2018: 1.0; 2019: 0.6; 2020: -8.7; 2021: 9.2; 2022: 4.9; 2023: 1.0; 2024: 1.1; 2025: 0.6
+Grecia: 2018: 2.1; 2019: 2.3; 2020: -9.2; 2021: 8.7; 2022: 5.5; 2023: 2.0; 2024: 2.1; 2025: 2.1
+Francia: 2018: 1.6; 2019: 2.0; 2020: -7.4; 2021: 6.9; 2022: 2.7; 2023: 1.6; 2024: 1.5; 2025: 0.8
+Media UE: 2018: 2.1; 2019: 1.9; 2020: -5.5; 2021: 6.4; 2022: 3.6; 2023: 0.4; 2024: 1.4; 2025: 1.4";NOT ENOUGH INFO;ES
+F29;finale;confronto;Nel 2025 il tasso di disoccupazione era più basso in Italia che in Svezia.;"Fonte: Eurostat. Tasso di disoccupazione, 15-74 anni (% della forza lavoro).
+Italia: 2018: 10.6; 2019: 9.9; 2020: 9.3; 2021: 9.5; 2022: 8.1; 2023: 7.7; 2024: 6.5; 2025: 6.1
+Germania: 2018: 3.2; 2019: 2.9; 2020: 3.6; 2021: 3.6; 2022: 3.1; 2023: 3.1; 2024: 3.5; 2025: 3.8
+Portogallo: 2018: 7.2; 2019: 6.6; 2020: 7.1; 2021: 6.7; 2022: 6.2; 2023: 6.5; 2024: 6.5; 2025: 6.0
+Media UE: 2018: 7.4; 2019: 6.8; 2020: 7.2; 2021: 7.1; 2022: 6.2; 2023: 6.1; 2024: 6.0; 2025: 6.0";NOT ENOUGH INFO;SE
+F30;finale;confronto;Nel 2025 l'Italia aveva il debito pubblico più alto in rapporto al PIL tra i Paesi del G7.;"Fonte: Eurostat. Debito pubblico (% del PIL).
+Italia: 2018: 134.5; 2019: 134.2; 2020: 154.7; 2021: 146.1; 2022: 138.4; 2023: 134.0; 2024: 134.3; 2025: 136.7
+Germania: 2018: 60.5; 2019: 58.3; 2020: 67.5; 2021: 67.4; 2022: 64.1; 2023: 61.8; 2024: 61.4; 2025: 62.8
+Francia: 2018: 98.5; 2019: 98.2; 2020: 114.9; 2021: 112.8; 2022: 111.4; 2023: 109.5; 2024: 112.6; 2025: 115.7
+Media UE: 2018: 79.4; 2019: 77.4; 2020: 89.4; 2021: 86.6; 2022: 82.3; 2023: 80.3; 2024: 80.3; 2025: 81.5";NOT ENOUGH INFO;UK US CA JP
+F31;finale;punti_percentuali;Tra il 2021 e il 2025 il tasso di disoccupazione italiano si è ridotto del 35,8%.;"Fonte: Eurostat. Tasso di disoccupazione, 15-74 anni (% della forza lavoro).
+Italia: 2018: 10.6; 2019: 9.9; 2020: 9.3; 2021: 9.5; 2022: 8.1; 2023: 7.7; 2024: 6.5; 2025: 6.1
+Spagna: 2018: 15.3; 2019: 14.1; 2020: 15.5; 2021: 14.9; 2022: 13.0; 2023: 12.2; 2024: 11.4; 2025: 10.5
+Grecia: 2018: 19.7; 2019: 17.9; 2020: 17.6; 2021: 14.7; 2022: 12.5; 2023: 11.1; 2024: 10.1; 2025: 8.9
+Media UE: 2018: 7.4; 2019: 6.8; 2020: 7.2; 2021: 7.1; 2022: 6.2; 2023: 6.1; 2024: 6.0; 2025: 6.0";SUPPORTS;
+F32;finale;punti_percentuali;Tra il 2018 e il 2024 la disoccupazione giovanile in Italia è scesa di 11,9 punti percentuali.;"Fonte: Eurostat. Tasso di disoccupazione giovanile, 15-24 anni (% della forza lavoro).
+Italia: 2018: 32.2; 2019: 29.2; 2020: 29.8; 2021: 29.7; 2022: 23.7; 2023: 22.7; 2024: 20.3; 2025: 20.6
+Germania: 2018: 6.6; 2019: 6.1; 2020: 7.9; 2021: 7.0; 2022: 6.0; 2023: 5.9; 2024: 6.6; 2025: 7.1
+Spagna: 2018: 34.3; 2019: 32.5; 2020: 38.3; 2021: 35.0; 2022: 29.7; 2023: 28.7; 2024: 26.5; 2025: 24.9
+Media UE: 2018: 16.7; 2019: 15.7; 2020: 17.6; 2021: 16.7; 2022: 14.6; 2023: 14.6; 2024: 15.0; 2025: 15.2";SUPPORTS;
+F33;finale;punti_percentuali;Dal 2020 al 2025 il tasso di occupazione italiano è aumentato di circa il 9%.;"Fonte: Eurostat. Tasso di occupazione, 20-64 anni (% della popolazione).
+Italia: 2018: 63.0; 2019: 63.5; 2020: 61.9; 2021: 62.7; 2022: 64.8; 2023: 66.3; 2024: 67.1; 2025: 67.6
+Spagna: 2018: 67.0; 2019: 68.0; 2020: 65.7; 2021: 67.5; 2022: 69.3; 2023: 70.5; 2024: 71.4; 2025: 72.4
+Grecia: 2018: 59.0; 2019: 60.8; 2020: 58.3; 2021: 62.6; 2022: 66.3; 2023: 67.4; 2024: 69.3; 2025: 71.0
+Media UE: 2018: 71.9; 2019: 72.7; 2020: 71.7; 2021: 73.0; 2022: 74.6; 2023: 75.3; 2024: 75.8; 2025: 76.1";SUPPORTS;
+F34;finale;punti_percentuali;Tra il 2020 e il 2023 il rapporto tra debito pubblico e PIL in Italia è sceso di 20,7 punti percentuali.;"Fonte: Eurostat. Debito pubblico (% del PIL).
+Italia: 2018: 134.5; 2019: 134.2; 2020: 154.7; 2021: 146.1; 2022: 138.4; 2023: 134.0; 2024: 134.3; 2025: 136.7
+Portogallo: 2018: 121.1; 2019: 116.1; 2020: 134.1; 2021: 123.9; 2022: 111.2; 2023: 96.9; 2024: 93.0; 2025: 89.2
+Grecia: 2018: 189.0; 2019: 183.2; 2020: 209.4; 2021: 197.3; 2022: 177.8; 2023: 164.0; 2024: 153.5; 2025: 145.4
+Media UE: 2018: 79.4; 2019: 77.4; 2020: 89.4; 2021: 86.6; 2022: 82.3; 2023: 80.3; 2024: 80.3; 2025: 81.5";SUPPORTS;
+F35;finale;punti_percentuali;Tra il 2021 e il 2022 il tasso di disoccupazione giovanile italiano si è ridotto di circa il 20%.;"Fonte: Eurostat. Tasso di disoccupazione giovanile, 15-24 anni (% della forza lavoro).
+Italia: 2018: 32.2; 2019: 29.2; 2020: 29.8; 2021: 29.7; 2022: 23.7; 2023: 22.7; 2024: 20.3; 2025: 20.6
+Francia: 2018: 22.1; 2019: 20.8; 2020: 21.6; 2021: 18.9; 2022: 17.4; 2023: 17.3; 2024: 18.8; 2025: 19.8
+Grecia: 2018: 41.2; 2019: 37.5; 2020: 38.0; 2021: 35.5; 2022: 31.4; 2023: 26.7; 2024: 22.5; 2025: 19.1
+Media UE: 2018: 16.7; 2019: 15.7; 2020: 17.6; 2021: 16.7; 2022: 14.6; 2023: 14.6; 2024: 15.0; 2025: 15.2";SUPPORTS;
+F36;finale;punti_percentuali;Tra il 2019 e il 2025 il tasso di disoccupazione giovanile italiano si è ridotto dell'8,6%.;"Fonte: Eurostat. Tasso di disoccupazione giovanile, 15-24 anni (% della forza lavoro).
+Italia: 2018: 32.2; 2019: 29.2; 2020: 29.8; 2021: 29.7; 2022: 23.7; 2023: 22.7; 2024: 20.3; 2025: 20.6
+Germania: 2018: 6.6; 2019: 6.1; 2020: 7.9; 2021: 7.0; 2022: 6.0; 2023: 5.9; 2024: 6.6; 2025: 7.1
+Portogallo: 2018: 20.2; 2019: 18.4; 2020: 22.4; 2021: 23.4; 2022: 19.2; 2023: 20.5; 2024: 21.6; 2025: 19.5
+Media UE: 2018: 16.7; 2019: 15.7; 2020: 17.6; 2021: 16.7; 2022: 14.6; 2023: 14.6; 2024: 15.0; 2025: 15.2";REFUTES;
+F37;finale;punti_percentuali;Dal 2018 al 2025 il tasso di occupazione italiano è aumentato del 4,6%.;"Fonte: Eurostat. Tasso di occupazione, 20-64 anni (% della popolazione).
+Italia: 2018: 63.0; 2019: 63.5; 2020: 61.9; 2021: 62.7; 2022: 64.8; 2023: 66.3; 2024: 67.1; 2025: 67.6
+Germania: 2018: 79.0; 2019: 79.7; 2020: 78.3; 2021: 79.6; 2022: 80.8; 2023: 81.1; 2024: 81.1; 2025: 81.1
+Portogallo: 2018: 74.6; 2019: 75.4; 2020: 73.9; 2021: 75.5; 2022: 77.1; 2023: 78.0; 2024: 78.5; 2025: 79.6
+Media UE: 2018: 71.9; 2019: 72.7; 2020: 71.7; 2021: 73.0; 2022: 74.6; 2023: 75.3; 2024: 75.8; 2025: 76.1";REFUTES;
+F38;finale;punti_percentuali;Tra il 2021 e il 2024 il rapporto tra debito pubblico e PIL in Italia è sceso di circa 8 punti percentuali.;"Fonte: Eurostat. Debito pubblico (% del PIL).
+Italia: 2018: 134.5; 2019: 134.2; 2020: 154.7; 2021: 146.1; 2022: 138.4; 2023: 134.0; 2024: 134.3; 2025: 136.7
+Francia: 2018: 98.5; 2019: 98.2; 2020: 114.9; 2021: 112.8; 2022: 111.4; 2023: 109.5; 2024: 112.6; 2025: 115.7
+Spagna: 2018: 99.8; 2019: 97.7; 2020: 119.3; 2021: 115.7; 2022: 109.3; 2023: 105.3; 2024: 101.4; 2025: 100.5
+Media UE: 2018: 79.4; 2019: 77.4; 2020: 89.4; 2021: 86.6; 2022: 82.3; 2023: 80.3; 2024: 80.3; 2025: 81.5";REFUTES;
+F39;finale;punti_percentuali;Tra il 2022 e il 2025 il tasso di disoccupazione italiano si è ridotto del 2%.;"Fonte: Eurostat. Tasso di disoccupazione, 15-74 anni (% della forza lavoro).
+Italia: 2018: 10.6; 2019: 9.9; 2020: 9.3; 2021: 9.5; 2022: 8.1; 2023: 7.7; 2024: 6.5; 2025: 6.1
+Germania: 2018: 3.2; 2019: 2.9; 2020: 3.6; 2021: 3.6; 2022: 3.1; 2023: 3.1; 2024: 3.5; 2025: 3.8
+Francia: 2018: 9.1; 2019: 8.5; 2020: 8.1; 2021: 7.9; 2022: 7.3; 2023: 7.4; 2024: 7.4; 2025: 7.7
+Media UE: 2018: 7.4; 2019: 6.8; 2020: 7.2; 2021: 7.1; 2022: 6.2; 2023: 6.1; 2024: 6.0; 2025: 6.0";REFUTES;
+F40;finale;punti_percentuali;Tra il 2021 e il 2024 il tasso di occupazione italiano è cresciuto di circa 7 punti percentuali.;"Fonte: Eurostat. Tasso di occupazione, 20-64 anni (% della popolazione).
+Italia: 2018: 63.0; 2019: 63.5; 2020: 61.9; 2021: 62.7; 2022: 64.8; 2023: 66.3; 2024: 67.1; 2025: 67.6
+Francia: 2018: 71.9; 2019: 72.2; 2020: 72.0; 2021: 73.1; 2022: 74.0; 2023: 74.3; 2024: 75.0; 2025: 75.4
+Spagna: 2018: 67.0; 2019: 68.0; 2020: 65.7; 2021: 67.5; 2022: 69.3; 2023: 70.5; 2024: 71.4; 2025: 72.4
+Media UE: 2018: 71.9; 2019: 72.7; 2020: 71.7; 2021: 73.0; 2022: 74.6; 2023: 75.3; 2024: 75.8; 2025: 76.1";REFUTES;
+F41;finale;punti_percentuali;Tra il 2015 e il 2025 il tasso di disoccupazione italiano è sceso di 5,8 punti percentuali.;"Fonte: Eurostat. Tasso di disoccupazione, 15-74 anni (% della forza lavoro).
+Italia: 2018: 10.6; 2019: 9.9; 2020: 9.3; 2021: 9.5; 2022: 8.1; 2023: 7.7; 2024: 6.5; 2025: 6.1
+Francia: 2018: 9.1; 2019: 8.5; 2020: 8.1; 2021: 7.9; 2022: 7.3; 2023: 7.4; 2024: 7.4; 2025: 7.7
+Grecia: 2018: 19.7; 2019: 17.9; 2020: 17.6; 2021: 14.7; 2022: 12.5; 2023: 11.1; 2024: 10.1; 2025: 8.9
+Media UE: 2018: 7.4; 2019: 6.8; 2020: 7.2; 2021: 7.1; 2022: 6.2; 2023: 6.1; 2024: 6.0; 2025: 6.0";NOT ENOUGH INFO;2015 2016 2017
+F42;finale;punti_percentuali;Tra il 2021 e il 2025 la disoccupazione giovanile femminile in Italia si è ridotta di circa il 30%.;"Fonte: Eurostat. Tasso di disoccupazione giovanile, 15-24 anni (% della forza lavoro).
+Italia: 2018: 32.2; 2019: 29.2; 2020: 29.8; 2021: 29.7; 2022: 23.7; 2023: 22.7; 2024: 20.3; 2025: 20.6
+Spagna: 2018: 34.3; 2019: 32.5; 2020: 38.3; 2021: 35.0; 2022: 29.7; 2023: 28.7; 2024: 26.5; 2025: 24.9
+Portogallo: 2018: 20.2; 2019: 18.4; 2020: 22.4; 2021: 23.4; 2022: 19.2; 2023: 20.5; 2024: 21.6; 2025: 19.5
+Media UE: 2018: 16.7; 2019: 15.7; 2020: 17.6; 2021: 16.7; 2022: 14.6; 2023: 14.6; 2024: 15.0; 2025: 15.2";NOT ENOUGH INFO;disoccupazione_giovani_femminile
+F43;finale;punti_percentuali;Tra il 2020 e il 2024 il debito pubblico italiano in euro si è ridotto di circa il 13%.;"Fonte: Eurostat. Debito pubblico (% del PIL).
+Italia: 2018: 134.5; 2019: 134.2; 2020: 154.7; 2021: 146.1; 2022: 138.4; 2023: 134.0; 2024: 134.3; 2025: 136.7
+Francia: 2018: 98.5; 2019: 98.2; 2020: 114.9; 2021: 112.8; 2022: 111.4; 2023: 109.5; 2024: 112.6; 2025: 115.7
+Portogallo: 2018: 121.1; 2019: 116.1; 2020: 134.1; 2021: 123.9; 2022: 111.2; 2023: 96.9; 2024: 93.0; 2025: 89.2
+Media UE: 2018: 79.4; 2019: 77.4; 2020: 89.4; 2021: 86.6; 2022: 82.3; 2023: 80.3; 2024: 80.3; 2025: 81.5";NOT ENOUGH INFO;debito_in_euro
+F44;finale;punti_percentuali;Tra il 2020 e il 2025 il numero di occupati in Italia è aumentato di circa il 9%.;"Fonte: Eurostat. Tasso di occupazione, 20-64 anni (% della popolazione).
+Italia: 2018: 63.0; 2019: 63.5; 2020: 61.9; 2021: 62.7; 2022: 64.8; 2023: 66.3; 2024: 67.1; 2025: 67.6
+Germania: 2018: 79.0; 2019: 79.7; 2020: 78.3; 2021: 79.6; 2022: 80.8; 2023: 81.1; 2024: 81.1; 2025: 81.1
+Grecia: 2018: 59.0; 2019: 60.8; 2020: 58.3; 2021: 62.6; 2022: 66.3; 2023: 67.4; 2024: 69.3; 2025: 71.0
+Media UE: 2018: 71.9; 2019: 72.7; 2020: 71.7; 2021: 73.0; 2022: 74.6; 2023: 75.3; 2024: 75.8; 2025: 76.1";NOT ENOUGH INFO;numero_occupati
+F45;finale;punti_percentuali;Tra il 2019 e il 2025 il tasso di occupazione italiano è aumentato di 4,1 punti percentuali.;"Fonte: Eurostat. Tasso di occupazione, 20-64 anni (% della popolazione).
+Italia: 2020: 61.9; 2021: 62.7; 2022: 64.8; 2023: 66.3; 2024: 67.1; 2025: 67.6
+Francia: 2020: 72.0; 2021: 73.1; 2022: 74.0; 2023: 74.3; 2024: 75.0; 2025: 75.4
+Portogallo: 2020: 73.9; 2021: 75.5; 2022: 77.1; 2023: 78.0; 2024: 78.5; 2025: 79.6
+Media UE: 2020: 71.7; 2021: 73.0; 2022: 74.6; 2023: 75.3; 2024: 75.8; 2025: 76.1";NOT ENOUGH INFO;2019
+F46;finale;livello_variazione;Tra il 2022 e il 2024 i prezzi in Italia hanno continuato a salire.;"Fonte: Eurostat. Inflazione media annua (variazione % dei prezzi rispetto all'anno precedente).
+Italia: 2018: 1.2; 2019: 0.6; 2020: -0.1; 2021: 1.9; 2022: 8.7; 2023: 5.9; 2024: 1.1; 2025: 1.7
+Francia: 2018: 2.1; 2019: 1.3; 2020: 0.5; 2021: 2.1; 2022: 5.9; 2023: 5.7; 2024: 2.3; 2025: 0.9
+Spagna: 2018: 1.7; 2019: 0.8; 2020: -0.3; 2021: 3.0; 2022: 8.3; 2023: 3.4; 2024: 2.9; 2025: 2.7
+Media UE: 2018: 1.8; 2019: 1.4; 2020: 0.7; 2021: 2.9; 2022: 9.2; 2023: 6.4; 2024: 2.6; 2025: 2.5";SUPPORTS;
+F47;finale;livello_variazione;Nel 2023 il PIL reale italiano era più alto che nel 2022.;"Fonte: Eurostat. Crescita del PIL reale (variazione % rispetto all'anno precedente).
+Italia: 2018: 1.0; 2019: 0.6; 2020: -8.7; 2021: 9.2; 2022: 4.9; 2023: 1.0; 2024: 1.1; 2025: 0.6
+Germania: 2018: 1.2; 2019: 1.1; 2020: -4.0; 2021: 4.0; 2022: 1.9; 2023: -1.0; 2024: 0.0; 2025: 0.2
+Francia: 2018: 1.6; 2019: 2.0; 2020: -7.4; 2021: 6.9; 2022: 2.7; 2023: 1.6; 2024: 1.5; 2025: 0.8
+Media UE: 2018: 2.1; 2019: 1.9; 2020: -5.5; 2021: 6.4; 2022: 3.6; 2023: 0.4; 2024: 1.4; 2025: 1.4";SUPPORTS;
+F48;finale;livello_variazione;Nel 2023 i prezzi in Italia sono aumentati più lentamente che nel 2022.;"Fonte: Eurostat. Inflazione media annua (variazione % dei prezzi rispetto all'anno precedente).
+Italia: 2018: 1.2; 2019: 0.6; 2020: -0.1; 2021: 1.9; 2022: 8.7; 2023: 5.9; 2024: 1.1; 2025: 1.7
+Germania: 2018: 1.9; 2019: 1.4; 2020: 0.4; 2021: 3.2; 2022: 8.7; 2023: 6.0; 2024: 2.5; 2025: 2.3
+Grecia: 2018: 0.8; 2019: 0.5; 2020: -1.3; 2021: 0.6; 2022: 9.3; 2023: 4.2; 2024: 3.0; 2025: 2.9
+Media UE: 2018: 1.8; 2019: 1.4; 2020: 0.7; 2021: 2.9; 2022: 9.2; 2023: 6.4; 2024: 2.6; 2025: 2.5";SUPPORTS;
+F49;finale;livello_variazione;Nel 2025 il PIL reale italiano è cresciuto a un ritmo più basso che nel 2024.;"Fonte: Eurostat. Crescita del PIL reale (variazione % rispetto all'anno precedente).
+Italia: 2018: 1.0; 2019: 0.6; 2020: -8.7; 2021: 9.2; 2022: 4.9; 2023: 1.0; 2024: 1.1; 2025: 0.6
+Spagna: 2018: 2.4; 2019: 2.0; 2020: -10.9; 2021: 6.7; 2022: 6.4; 2023: 2.4; 2024: 3.7; 2025: 2.6
+Portogallo: 2018: 2.9; 2019: 2.7; 2020: -8.2; 2021: 5.6; 2022: 7.0; 2023: 3.1; 2024: 2.7; 2025: 1.9
+Media UE: 2018: 2.1; 2019: 1.9; 2020: -5.5; 2021: 6.4; 2022: 3.6; 2023: 0.4; 2024: 1.4; 2025: 1.4";SUPPORTS;
+F50;finale;livello_variazione;Nel 2021 il PIL reale italiano era ancora sotto il livello del 2019.;"Fonte: Eurostat. Crescita del PIL reale (variazione % rispetto all'anno precedente).
+Italia: 2018: 1.0; 2019: 0.6; 2020: -8.7; 2021: 9.2; 2022: 4.9; 2023: 1.0; 2024: 1.1; 2025: 0.6
+Francia: 2018: 1.6; 2019: 2.0; 2020: -7.4; 2021: 6.9; 2022: 2.7; 2023: 1.6; 2024: 1.5; 2025: 0.8
+Spagna: 2018: 2.4; 2019: 2.0; 2020: -10.9; 2021: 6.7; 2022: 6.4; 2023: 2.4; 2024: 3.7; 2025: 2.6
+Media UE: 2018: 2.1; 2019: 1.9; 2020: -5.5; 2021: 6.4; 2022: 3.6; 2023: 0.4; 2024: 1.4; 2025: 1.4";SUPPORTS;
+F51;finale;livello_variazione;Nel 2023 i prezzi in Italia sono diminuiti rispetto al 2022.;"Fonte: Eurostat. Inflazione media annua (variazione % dei prezzi rispetto all'anno precedente).
+Italia: 2018: 1.2; 2019: 0.6; 2020: -0.1; 2021: 1.9; 2022: 8.7; 2023: 5.9; 2024: 1.1; 2025: 1.7
+Francia: 2018: 2.1; 2019: 1.3; 2020: 0.5; 2021: 2.1; 2022: 5.9; 2023: 5.7; 2024: 2.3; 2025: 0.9
+Portogallo: 2018: 1.2; 2019: 0.3; 2020: -0.1; 2021: 0.9; 2022: 8.1; 2023: 5.3; 2024: 2.7; 2025: 2.2
+Media UE: 2018: 1.8; 2019: 1.4; 2020: 0.7; 2021: 2.9; 2022: 9.2; 2023: 6.4; 2024: 2.6; 2025: 2.5";REFUTES;
+F52;finale;livello_variazione;Nel 2022 il PIL reale italiano è diminuito rispetto al 2021.;"Fonte: Eurostat. Crescita del PIL reale (variazione % rispetto all'anno precedente).
+Italia: 2018: 1.0; 2019: 0.6; 2020: -8.7; 2021: 9.2; 2022: 4.9; 2023: 1.0; 2024: 1.1; 2025: 0.6
+Germania: 2018: 1.2; 2019: 1.1; 2020: -4.0; 2021: 4.0; 2022: 1.9; 2023: -1.0; 2024: 0.0; 2025: 0.2
+Grecia: 2018: 2.1; 2019: 2.3; 2020: -9.2; 2021: 8.7; 2022: 5.5; 2023: 2.0; 2024: 2.1; 2025: 2.1
+Media UE: 2018: 2.1; 2019: 1.9; 2020: -5.5; 2021: 6.4; 2022: 3.6; 2023: 0.4; 2024: 1.4; 2025: 1.4";REFUTES;
+F53;finale;livello_variazione;Nel 2025 i prezzi in Italia sono aumentati più lentamente che nel 2024.;"Fonte: Eurostat. Inflazione media annua (variazione % dei prezzi rispetto all'anno precedente).
+Italia: 2018: 1.2; 2019: 0.6; 2020: -0.1; 2021: 1.9; 2022: 8.7; 2023: 5.9; 2024: 1.1; 2025: 1.7
+Spagna: 2018: 1.7; 2019: 0.8; 2020: -0.3; 2021: 3.0; 2022: 8.3; 2023: 3.4; 2024: 2.9; 2025: 2.7
+Grecia: 2018: 0.8; 2019: 0.5; 2020: -1.3; 2021: 0.6; 2022: 9.3; 2023: 4.2; 2024: 3.0; 2025: 2.9
+Media UE: 2018: 1.8; 2019: 1.4; 2020: 0.7; 2021: 2.9; 2022: 9.2; 2023: 6.4; 2024: 2.6; 2025: 2.5";REFUTES;
+F54;finale;livello_variazione;Tra il 2023 e il 2025 il PIL reale italiano si è ridotto.;"Fonte: Eurostat. Crescita del PIL reale (variazione % rispetto all'anno precedente).
+Italia: 2018: 1.0; 2019: 0.6; 2020: -8.7; 2021: 9.2; 2022: 4.9; 2023: 1.0; 2024: 1.1; 2025: 0.6
+Francia: 2018: 1.6; 2019: 2.0; 2020: -7.4; 2021: 6.9; 2022: 2.7; 2023: 1.6; 2024: 1.5; 2025: 0.8
+Grecia: 2018: 2.1; 2019: 2.3; 2020: -9.2; 2021: 8.7; 2022: 5.5; 2023: 2.0; 2024: 2.1; 2025: 2.1
+Media UE: 2018: 2.1; 2019: 1.9; 2020: -5.5; 2021: 6.4; 2022: 3.6; 2023: 0.4; 2024: 1.4; 2025: 1.4";REFUTES;
+F55;finale;livello_variazione;Nel 2025 i prezzi in Italia erano più bassi che nel 2022.;"Fonte: Eurostat. Inflazione media annua (variazione % dei prezzi rispetto all'anno precedente).
+Italia: 2018: 1.2; 2019: 0.6; 2020: -0.1; 2021: 1.9; 2022: 8.7; 2023: 5.9; 2024: 1.1; 2025: 1.7
+Germania: 2018: 1.9; 2019: 1.4; 2020: 0.4; 2021: 3.2; 2022: 8.7; 2023: 6.0; 2024: 2.5; 2025: 2.3
+Portogallo: 2018: 1.2; 2019: 0.3; 2020: -0.1; 2021: 0.9; 2022: 8.1; 2023: 5.3; 2024: 2.7; 2025: 2.2
+Media UE: 2018: 1.8; 2019: 1.4; 2020: 0.7; 2021: 2.9; 2022: 9.2; 2023: 6.4; 2024: 2.6; 2025: 2.5";REFUTES;
+F56;finale;livello_variazione;Nel 2025 il livello dei prezzi era più basso in Italia che in Germania.;"Fonte: Eurostat. Inflazione media annua (variazione % dei prezzi rispetto all'anno precedente).
+Italia: 2018: 1.2; 2019: 0.6; 2020: -0.1; 2021: 1.9; 2022: 8.7; 2023: 5.9; 2024: 1.1; 2025: 1.7
+Germania: 2018: 1.9; 2019: 1.4; 2020: 0.4; 2021: 3.2; 2022: 8.7; 2023: 6.0; 2024: 2.5; 2025: 2.3
+Francia: 2018: 2.1; 2019: 1.3; 2020: 0.5; 2021: 2.1; 2022: 5.9; 2023: 5.7; 2024: 2.3; 2025: 0.9
+Media UE: 2018: 1.8; 2019: 1.4; 2020: 0.7; 2021: 2.9; 2022: 9.2; 2023: 6.4; 2024: 2.6; 2025: 2.5";NOT ENOUGH INFO;livello_prezzi
+F57;finale;livello_variazione;Nel 2025 il PIL reale per abitante in Italia era più alto che nel 2022.;"Fonte: Eurostat. Crescita del PIL reale (variazione % rispetto all'anno precedente).
+Italia: 2018: 1.0; 2019: 0.6; 2020: -8.7; 2021: 9.2; 2022: 4.9; 2023: 1.0; 2024: 1.1; 2025: 0.6
+Germania: 2018: 1.2; 2019: 1.1; 2020: -4.0; 2021: 4.0; 2022: 1.9; 2023: -1.0; 2024: 0.0; 2025: 0.2
+Spagna: 2018: 2.4; 2019: 2.0; 2020: -10.9; 2021: 6.7; 2022: 6.4; 2023: 2.4; 2024: 3.7; 2025: 2.6
+Media UE: 2018: 2.1; 2019: 1.9; 2020: -5.5; 2021: 6.4; 2022: 3.6; 2023: 0.4; 2024: 1.4; 2025: 1.4";NOT ENOUGH INFO;pil_per_abitante
+F58;finale;livello_variazione;Nel 2025 i prezzi dei prodotti alimentari in Italia erano più alti che nel 2023.;"Fonte: Eurostat. Inflazione media annua (variazione % dei prezzi rispetto all'anno precedente).
+Italia: 2018: 1.2; 2019: 0.6; 2020: -0.1; 2021: 1.9; 2022: 8.7; 2023: 5.9; 2024: 1.1; 2025: 1.7
+Spagna: 2018: 1.7; 2019: 0.8; 2020: -0.3; 2021: 3.0; 2022: 8.3; 2023: 3.4; 2024: 2.9; 2025: 2.7
+Portogallo: 2018: 1.2; 2019: 0.3; 2020: -0.1; 2021: 0.9; 2022: 8.1; 2023: 5.3; 2024: 2.7; 2025: 2.2
+Media UE: 2018: 1.8; 2019: 1.4; 2020: 0.7; 2021: 2.9; 2022: 9.2; 2023: 6.4; 2024: 2.6; 2025: 2.5";NOT ENOUGH INFO;prezzi_alimentari
+F59;finale;livello_variazione;Nel 2025 il PIL reale italiano era più alto che nel 2008.;"Fonte: Eurostat. Crescita del PIL reale (variazione % rispetto all'anno precedente).
+Italia: 2018: 1.0; 2019: 0.6; 2020: -8.7; 2021: 9.2; 2022: 4.9; 2023: 1.0; 2024: 1.1; 2025: 0.6
+Francia: 2018: 1.6; 2019: 2.0; 2020: -7.4; 2021: 6.9; 2022: 2.7; 2023: 1.6; 2024: 1.5; 2025: 0.8
+Portogallo: 2018: 2.9; 2019: 2.7; 2020: -8.2; 2021: 5.6; 2022: 7.0; 2023: 3.1; 2024: 2.7; 2025: 1.9
+Media UE: 2018: 2.1; 2019: 1.9; 2020: -5.5; 2021: 6.4; 2022: 3.6; 2023: 0.4; 2024: 1.4; 2025: 1.4";NOT ENOUGH INFO;2008 2009 2010 2011 2012 2013 2014 2015 2016 2017
+F60;finale;livello_variazione;Nel 2023 gli stipendi in Italia sono cresciuti più lentamente dei prezzi.;"Fonte: Eurostat. Inflazione media annua (variazione % dei prezzi rispetto all'anno precedente).
+Italia: 2018: 1.2; 2019: 0.6; 2020: -0.1; 2021: 1.9; 2022: 8.7; 2023: 5.9; 2024: 1.1; 2025: 1.7
+Francia: 2018: 2.1; 2019: 1.3; 2020: 0.5; 2021: 2.1; 2022: 5.9; 2023: 5.7; 2024: 2.3; 2025: 0.9
+Grecia: 2018: 0.8; 2019: 0.5; 2020: -1.3; 2021: 0.6; 2022: 9.3; 2023: 4.2; 2024: 3.0; 2025: 2.9
+Media UE: 2018: 1.8; 2019: 1.4; 2020: 0.7; 2021: 2.9; 2022: 9.2; 2023: 6.4; 2024: 2.6; 2025: 2.5";NOT ENOUGH INFO;stipendi
+P01;prova;andamento;Tra il 2023 e il 2025 il debito pubblico italiano in rapporto al PIL è aumentato ogni anno.;"Fonte: Eurostat. Debito pubblico (% del PIL).
+Italia: 2018: 134.5; 2019: 134.2; 2020: 154.7; 2021: 146.1; 2022: 138.4; 2023: 134.0; 2024: 134.3; 2025: 136.7
+Francia: 2018: 98.5; 2019: 98.2; 2020: 114.9; 2021: 112.8; 2022: 111.4; 2023: 109.5; 2024: 112.6; 2025: 115.7
+Portogallo: 2018: 121.1; 2019: 116.1; 2020: 134.1; 2021: 123.9; 2022: 111.2; 2023: 96.9; 2024: 93.0; 2025: 89.2
+Media UE: 2018: 79.4; 2019: 77.4; 2020: 89.4; 2021: 86.6; 2022: 82.3; 2023: 80.3; 2024: 80.3; 2025: 81.5";SUPPORTS;
+P02;prova;andamento;L'inflazione in Italia è scesa ogni anno dal 2022 al 2025.;"Fonte: Eurostat. Inflazione media annua (variazione % dei prezzi rispetto all'anno precedente).
+Italia: 2018: 1.2; 2019: 0.6; 2020: -0.1; 2021: 1.9; 2022: 8.7; 2023: 5.9; 2024: 1.1; 2025: 1.7
+Francia: 2018: 2.1; 2019: 1.3; 2020: 0.5; 2021: 2.1; 2022: 5.9; 2023: 5.7; 2024: 2.3; 2025: 0.9
+Grecia: 2018: 0.8; 2019: 0.5; 2020: -1.3; 2021: 0.6; 2022: 9.3; 2023: 4.2; 2024: 3.0; 2025: 2.9
+Media UE: 2018: 1.8; 2019: 1.4; 2020: 0.7; 2021: 2.9; 2022: 9.2; 2023: 6.4; 2024: 2.6; 2025: 2.5";REFUTES;
+P03;prova;andamento;Il tasso di occupazione femminile in Italia è cresciuto ogni anno tra il 2021 e il 2025.;"Fonte: Eurostat. Tasso di occupazione, 20-64 anni (% della popolazione).
+Italia: 2018: 63.0; 2019: 63.5; 2020: 61.9; 2021: 62.7; 2022: 64.8; 2023: 66.3; 2024: 67.1; 2025: 67.6
+Germania: 2018: 79.0; 2019: 79.7; 2020: 78.3; 2021: 79.6; 2022: 80.8; 2023: 81.1; 2024: 81.1; 2025: 81.1
+Spagna: 2018: 67.0; 2019: 68.0; 2020: 65.7; 2021: 67.5; 2022: 69.3; 2023: 70.5; 2024: 71.4; 2025: 72.4
+Media UE: 2018: 71.9; 2019: 72.7; 2020: 71.7; 2021: 73.0; 2022: 74.6; 2023: 75.3; 2024: 75.8; 2025: 76.1";NOT ENOUGH INFO;occupazione_femminile
+P04;prova;confronto;Nel 2025 il tasso di disoccupazione era più basso in Italia che in Francia.;"Fonte: Eurostat. Tasso di disoccupazione, 15-74 anni (% della forza lavoro).
+Italia: 2018: 10.6; 2019: 9.9; 2020: 9.3; 2021: 9.5; 2022: 8.1; 2023: 7.7; 2024: 6.5; 2025: 6.1
+Germania: 2018: 3.2; 2019: 2.9; 2020: 3.6; 2021: 3.6; 2022: 3.1; 2023: 3.1; 2024: 3.5; 2025: 3.8
+Francia: 2018: 9.1; 2019: 8.5; 2020: 8.1; 2021: 7.9; 2022: 7.3; 2023: 7.4; 2024: 7.4; 2025: 7.7
+Media UE: 2018: 7.4; 2019: 6.8; 2020: 7.2; 2021: 7.1; 2022: 6.2; 2023: 6.1; 2024: 6.0; 2025: 6.0";SUPPORTS;
+P05;prova;confronto;Nel 2025 il tasso di occupazione era più alto in Italia che in Grecia.;"Fonte: Eurostat. Tasso di occupazione, 20-64 anni (% della popolazione).
+Italia: 2018: 63.0; 2019: 63.5; 2020: 61.9; 2021: 62.7; 2022: 64.8; 2023: 66.3; 2024: 67.1; 2025: 67.6
+Spagna: 2018: 67.0; 2019: 68.0; 2020: 65.7; 2021: 67.5; 2022: 69.3; 2023: 70.5; 2024: 71.4; 2025: 72.4
+Grecia: 2018: 59.0; 2019: 60.8; 2020: 58.3; 2021: 62.6; 2022: 66.3; 2023: 67.4; 2024: 69.3; 2025: 71.0
+Media UE: 2018: 71.9; 2019: 72.7; 2020: 71.7; 2021: 73.0; 2022: 74.6; 2023: 75.3; 2024: 75.8; 2025: 76.1";REFUTES;
+P06;prova;confronto;Nel 2025 l'Italia aveva la disoccupazione giovanile più alta di tutta l'Unione europea.;"Fonte: Eurostat. Tasso di disoccupazione giovanile, 15-24 anni (% della forza lavoro).
+Italia: 2018: 32.2; 2019: 29.2; 2020: 29.8; 2021: 29.7; 2022: 23.7; 2023: 22.7; 2024: 20.3; 2025: 20.6
+Germania: 2018: 6.6; 2019: 6.1; 2020: 7.9; 2021: 7.0; 2022: 6.0; 2023: 5.9; 2024: 6.6; 2025: 7.1
+Francia: 2018: 22.1; 2019: 20.8; 2020: 21.6; 2021: 18.9; 2022: 17.4; 2023: 17.3; 2024: 18.8; 2025: 19.8
+Portogallo: 2018: 20.2; 2019: 18.4; 2020: 22.4; 2021: 23.4; 2022: 19.2; 2023: 20.5; 2024: 21.6; 2025: 19.5
+Media UE: 2018: 16.7; 2019: 15.7; 2020: 17.6; 2021: 16.7; 2022: 14.6; 2023: 14.6; 2024: 15.0; 2025: 15.2";NOT ENOUGH INFO;AT BE BG CY CZ DK EE EL ES FI HR HU IE LT LU LV MT NL PL RO SE SI SK
+P07;prova;confronto;Nel 2022 l'inflazione italiana era più bassa della media dell'Unione europea.;"Fonte: Eurostat. Inflazione media annua (variazione % dei prezzi rispetto all'anno precedente).
+Italia: 2018: 1.2; 2019: 0.6; 2020: -0.1; 2021: 1.9; 2022: 8.7; 2023: 5.9; 2024: 1.1; 2025: 1.7
+Germania: 2018: 1.9; 2019: 1.4; 2020: 0.4; 2021: 3.2; 2022: 8.7; 2023: 6.0; 2024: 2.5; 2025: 2.3
+Francia: 2018: 2.1; 2019: 1.3; 2020: 0.5; 2021: 2.1; 2022: 5.9; 2023: 5.7; 2024: 2.3; 2025: 0.9
+Media UE: 2018: 1.8; 2019: 1.4; 2020: 0.7; 2021: 2.9; 2022: 9.2; 2023: 6.4; 2024: 2.6; 2025: 2.5";SUPPORTS;
+P08;prova;confronto;Nel 2023 il PIL reale italiano è cresciuto meno della media dell'Unione europea.;"Fonte: Eurostat. Crescita del PIL reale (variazione % rispetto all'anno precedente).
+Italia: 2018: 1.0; 2019: 0.6; 2020: -8.7; 2021: 9.2; 2022: 4.9; 2023: 1.0; 2024: 1.1; 2025: 0.6
+Spagna: 2018: 2.4; 2019: 2.0; 2020: -10.9; 2021: 6.7; 2022: 6.4; 2023: 2.4; 2024: 3.7; 2025: 2.6
+Francia: 2018: 1.6; 2019: 2.0; 2020: -7.4; 2021: 6.9; 2022: 2.7; 2023: 1.6; 2024: 1.5; 2025: 0.8
+Media UE: 2018: 2.1; 2019: 1.9; 2020: -5.5; 2021: 6.4; 2022: 3.6; 2023: 0.4; 2024: 1.4; 2025: 1.4";REFUTES;
+P09;prova;confronto;Nel 2025 il debito pubblico in rapporto al PIL era più alto in Italia che in Belgio.;"Fonte: Eurostat. Debito pubblico (% del PIL).
+Italia: 2018: 134.5; 2019: 134.2; 2020: 154.7; 2021: 146.1; 2022: 138.4; 2023: 134.0; 2024: 134.3; 2025: 136.7
+Francia: 2018: 98.5; 2019: 98.2; 2020: 114.9; 2021: 112.8; 2022: 111.4; 2023: 109.5; 2024: 112.6; 2025: 115.7
+Spagna: 2018: 99.8; 2019: 97.7; 2020: 119.3; 2021: 115.7; 2022: 109.3; 2023: 105.3; 2024: 101.4; 2025: 100.5
+Media UE: 2018: 79.4; 2019: 77.4; 2020: 89.4; 2021: 86.6; 2022: 82.3; 2023: 80.3; 2024: 80.3; 2025: 81.5";NOT ENOUGH INFO;BE
+P10;prova;punti_percentuali;Tra il 2019 e il 2020 il rapporto tra debito pubblico e PIL in Italia è aumentato di 20,5 punti percentuali.;"Fonte: Eurostat. Debito pubblico (% del PIL).
+Italia: 2018: 134.5; 2019: 134.2; 2020: 154.7; 2021: 146.1; 2022: 138.4; 2023: 134.0; 2024: 134.3; 2025: 136.7
+Germania: 2018: 60.5; 2019: 58.3; 2020: 67.5; 2021: 67.4; 2022: 64.1; 2023: 61.8; 2024: 61.4; 2025: 62.8
+Grecia: 2018: 189.0; 2019: 183.2; 2020: 209.4; 2021: 197.3; 2022: 177.8; 2023: 164.0; 2024: 153.5; 2025: 145.4
+Media UE: 2018: 79.4; 2019: 77.4; 2020: 89.4; 2021: 86.6; 2022: 82.3; 2023: 80.3; 2024: 80.3; 2025: 81.5";SUPPORTS;
+P11;prova;punti_percentuali;Tra il 2018 e il 2022 il tasso di disoccupazione italiano si è ridotto del 2,5%.;"Fonte: Eurostat. Tasso di disoccupazione, 15-74 anni (% della forza lavoro).
+Italia: 2018: 10.6; 2019: 9.9; 2020: 9.3; 2021: 9.5; 2022: 8.1; 2023: 7.7; 2024: 6.5; 2025: 6.1
+Spagna: 2018: 15.3; 2019: 14.1; 2020: 15.5; 2021: 14.9; 2022: 13.0; 2023: 12.2; 2024: 11.4; 2025: 10.5
+Portogallo: 2018: 7.2; 2019: 6.6; 2020: 7.1; 2021: 6.7; 2022: 6.2; 2023: 6.5; 2024: 6.5; 2025: 6.0
+Media UE: 2018: 7.4; 2019: 6.8; 2020: 7.2; 2021: 7.1; 2022: 6.2; 2023: 6.1; 2024: 6.0; 2025: 6.0";REFUTES;
+P12;prova;punti_percentuali;Tra il 2021 e il 2025 il tasso di disoccupazione nel Mezzogiorno è sceso di 5 punti percentuali.;"Fonte: Eurostat. Tasso di disoccupazione, 15-74 anni (% della forza lavoro).
+Italia: 2018: 10.6; 2019: 9.9; 2020: 9.3; 2021: 9.5; 2022: 8.1; 2023: 7.7; 2024: 6.5; 2025: 6.1
+Francia: 2018: 9.1; 2019: 8.5; 2020: 8.1; 2021: 7.9; 2022: 7.3; 2023: 7.4; 2024: 7.4; 2025: 7.7
+Portogallo: 2018: 7.2; 2019: 6.6; 2020: 7.1; 2021: 6.7; 2022: 6.2; 2023: 6.5; 2024: 6.5; 2025: 6.0
+Media UE: 2018: 7.4; 2019: 6.8; 2020: 7.2; 2021: 7.1; 2022: 6.2; 2023: 6.1; 2024: 6.0; 2025: 6.0";NOT ENOUGH INFO;disoccupazione_mezzogiorno
+P13;prova;livello_variazione;Nel 2020 i prezzi in Italia sono leggermente diminuiti rispetto al 2019.;"Fonte: Eurostat. Inflazione media annua (variazione % dei prezzi rispetto all'anno precedente).
+Italia: 2018: 1.2; 2019: 0.6; 2020: -0.1; 2021: 1.9; 2022: 8.7; 2023: 5.9; 2024: 1.1; 2025: 1.7
+Germania: 2018: 1.9; 2019: 1.4; 2020: 0.4; 2021: 3.2; 2022: 8.7; 2023: 6.0; 2024: 2.5; 2025: 2.3
+Francia: 2018: 2.1; 2019: 1.3; 2020: 0.5; 2021: 2.1; 2022: 5.9; 2023: 5.7; 2024: 2.3; 2025: 0.9
+Media UE: 2018: 1.8; 2019: 1.4; 2020: 0.7; 2021: 2.9; 2022: 9.2; 2023: 6.4; 2024: 2.6; 2025: 2.5";SUPPORTS;
+P14;prova;livello_variazione;Nel 2022 il PIL reale italiano è cresciuto a un ritmo più alto che nel 2021.;"Fonte: Eurostat. Crescita del PIL reale (variazione % rispetto all'anno precedente).
+Italia: 2018: 1.0; 2019: 0.6; 2020: -8.7; 2021: 9.2; 2022: 4.9; 2023: 1.0; 2024: 1.1; 2025: 0.6
+Francia: 2018: 1.6; 2019: 2.0; 2020: -7.4; 2021: 6.9; 2022: 2.7; 2023: 1.6; 2024: 1.5; 2025: 0.8
+Spagna: 2018: 2.4; 2019: 2.0; 2020: -10.9; 2021: 6.7; 2022: 6.4; 2023: 2.4; 2024: 3.7; 2025: 2.6
+Media UE: 2018: 2.1; 2019: 1.9; 2020: -5.5; 2021: 6.4; 2022: 3.6; 2023: 0.4; 2024: 1.4; 2025: 1.4";REFUTES;
+P15;prova;livello_variazione;Nel 2025 il PIL italiano era più alto di quello spagnolo.;"Fonte: Eurostat. Crescita del PIL reale (variazione % rispetto all'anno precedente).
+Italia: 2018: 1.0; 2019: 0.6; 2020: -8.7; 2021: 9.2; 2022: 4.9; 2023: 1.0; 2024: 1.1; 2025: 0.6
+Germania: 2018: 1.2; 2019: 1.1; 2020: -4.0; 2021: 4.0; 2022: 1.9; 2023: -1.0; 2024: 0.0; 2025: 0.2
+Spagna: 2018: 2.4; 2019: 2.0; 2020: -10.9; 2021: 6.7; 2022: 6.4; 2023: 2.4; 2024: 3.7; 2025: 2.6
+Media UE: 2018: 2.1; 2019: 1.9; 2020: -5.5; 2021: 6.4; 2022: 3.6; 2023: 0.4; 2024: 1.4; 2025: 1.4";NOT ENOUGH INFO;pil_in_euro

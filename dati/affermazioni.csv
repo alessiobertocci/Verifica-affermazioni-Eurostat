@@ -1,0 +1,76 @@
+id;gruppo;forma;affermazione;indicatore;paesi;anno_inizio;anno_fine;direzione;misura;valore;indicatore_evidenza;paesi_evidenza;inizio_evidenza;fine_evidenza;etichetta_prevista
+F01;finale;andamento;Il tasso di disoccupazione in Italia è sceso ogni anno tra il 2021 e il 2025.;disoccupazione;IT;2021;2025;calo;;;disoccupazione;IT FR ES EU27_2020;2018;2025;SUPPORTS
+F02;finale;andamento;Dal 2020 al 2025 il tasso di occupazione italiano è cresciuto ogni anno.;occupazione;IT;2020;2025;aumento;;;occupazione;IT DE FR EU27_2020;2018;2025;SUPPORTS
+F03;finale;andamento;La disoccupazione giovanile italiana è calata senza interruzioni dal 2020 al 2024.;disoccupazione_giovani;IT;2020;2024;calo;;;disoccupazione_giovani;IT ES EL EU27_2020;2018;2025;SUPPORTS
+F04;finale;andamento;Il debito pubblico italiano in rapporto al PIL è diminuito ogni anno tra il 2020 e il 2023.;debito;IT;2020;2023;calo;;;debito;IT FR DE EU27_2020;2018;2025;SUPPORTS
+F05;finale;andamento;Tra il 2020 e il 2022 l'inflazione in Italia è aumentata di anno in anno.;inflazione;IT;2020;2022;aumento;;;inflazione;IT DE ES EU27_2020;2018;2025;SUPPORTS
+F06;finale;andamento;Il tasso di disoccupazione italiano è sceso ogni anno dal 2018 al 2025.;disoccupazione;IT;2018;2025;calo;;;disoccupazione;IT DE EL EU27_2020;2018;2025;REFUTES
+F07;finale;andamento;In Italia il tasso di occupazione è aumentato ogni anno tra il 2018 e il 2025.;occupazione;IT;2018;2025;aumento;;;occupazione;IT ES PT EU27_2020;2018;2025;REFUTES
+F08;finale;andamento;La disoccupazione giovanile in Italia è diminuita senza interruzioni dal 2020 al 2025.;disoccupazione_giovani;IT;2020;2025;calo;;;disoccupazione_giovani;IT FR PT EU27_2020;2018;2025;REFUTES
+F09;finale;andamento;Tra il 2018 e il 2021 il debito pubblico italiano in rapporto al PIL è cresciuto ogni anno.;debito;IT;2018;2021;aumento;;;debito;IT ES EL EU27_2020;2018;2025;REFUTES
+F10;finale;andamento;La crescita del PIL reale italiano ha rallentato ogni anno tra il 2021 e il 2025.;crescita;IT;2021;2025;calo;;;crescita;IT DE FR EU27_2020;2018;2025;REFUTES
+F11;finale;andamento;Il tasso di disoccupazione in Italia è sceso ogni anno tra il 2015 e il 2020.;disoccupazione;IT;2015;2020;calo;;;disoccupazione;IT ES PT EU27_2020;2018;2025;NOT ENOUGH INFO
+F12;finale;andamento;Il tasso di occupazione italiano è cresciuto ogni anno dal 2015 al 2019.;occupazione;IT;2015;2019;aumento;;;occupazione;IT FR EL EU27_2020;2018;2025;NOT ENOUGH INFO
+F13;finale;andamento;La disoccupazione femminile in Italia è diminuita ogni anno tra il 2021 e il 2025.;disoccupazione_femminile;IT;2021;2025;calo;;;disoccupazione;IT DE FR EU27_2020;2018;2025;NOT ENOUGH INFO
+F14;finale;andamento;Tra il 2020 e il 2023 il debito pubblico italiano in euro è diminuito ogni anno.;debito_in_euro;IT;2020;2023;calo;;;debito;IT DE ES EU27_2020;2018;2025;NOT ENOUGH INFO
+F15;finale;andamento;L'inflazione in Italia è scesa ogni anno tra il 2022 e il 2024.;inflazione;IT;2022;2024;calo;;;inflazione;DE FR ES EU27_2020;2018;2025;NOT ENOUGH INFO
+F16;finale;confronto;Nel 2025 l'Italia aveva il tasso di occupazione più basso tra Italia, Germania, Francia, Spagna e Grecia.;occupazione;IT DE FR ES EL;2025;2025;minimo;;;occupazione;IT DE FR ES EL;2018;2025;SUPPORTS
+F17;finale;confronto;Nel 2025 il debito pubblico in rapporto al PIL era più alto in Italia che in Francia, Spagna e Portogallo.;debito;IT FR ES PT;2025;2025;massimo;;;debito;IT FR ES PT EU27_2020;2018;2025;SUPPORTS
+F18;finale;confronto;Nel 2024 l'inflazione italiana era inferiore alla media dell'Unione europea.;inflazione;IT EU27_2020;2024;2024;minimo;;;inflazione;IT FR DE EU27_2020;2018;2025;SUPPORTS
+F19;finale;confronto;Nel 2021 il PIL reale italiano è cresciuto più della media dell'Unione europea.;crescita;IT EU27_2020;2021;2021;massimo;;;crescita;IT DE ES EU27_2020;2018;2025;SUPPORTS
+F20;finale;confronto;Nel 2025 la disoccupazione giovanile era più alta in Italia che in Francia.;disoccupazione_giovani;IT FR;2025;2025;massimo;;;disoccupazione_giovani;IT FR ES EU27_2020;2018;2025;SUPPORTS
+F21;finale;confronto;Nel 2025 il tasso di disoccupazione italiano era inferiore alla media dell'Unione europea.;disoccupazione;IT EU27_2020;2025;2025;minimo;;;disoccupazione;IT FR ES EU27_2020;2018;2025;REFUTES
+F22;finale;confronto;Nel 2025 l'Italia aveva la disoccupazione giovanile più alta tra Italia, Francia, Portogallo e Svezia.;disoccupazione_giovani;IT FR PT SE;2025;2025;massimo;;;disoccupazione_giovani;IT FR PT SE EU27_2020;2018;2025;REFUTES
+F23;finale;confronto;Nel 2020 il debito pubblico in rapporto al PIL era più alto in Italia che in Grecia, Spagna e Portogallo.;debito;IT EL ES PT;2020;2020;massimo;;;debito;IT EL ES PT EU27_2020;2018;2025;REFUTES
+F24;finale;confronto;Nel 2025 il PIL reale è cresciuto più in Italia che in Francia.;crescita;IT FR;2025;2025;massimo;;;crescita;IT FR DE EU27_2020;2018;2025;REFUTES
+F25;finale;confronto;Nel 2025 l'Italia aveva l'inflazione più bassa tra Italia, Germania, Francia e Spagna.;inflazione;IT DE FR ES;2025;2025;minimo;;;inflazione;IT DE FR ES EU27_2020;2018;2025;REFUTES
+F26;finale;confronto;Nel 2025 l'Italia aveva il tasso di occupazione più basso di tutta l'Unione europea.;occupazione;UE;2025;2025;minimo;;;occupazione;IT DE ES PT EU27_2020;2018;2025;NOT ENOUGH INFO
+F27;finale;confronto;Nel 2024 l'inflazione italiana era la più bassa di tutta l'Unione europea.;inflazione;UE;2024;2024;minimo;;;inflazione;IT DE FR EL EU27_2020;2018;2025;NOT ENOUGH INFO
+F28;finale;confronto;Nel 2021 il PIL reale è cresciuto più in Italia che in Grecia e in Spagna.;crescita;IT EL ES;2021;2021;massimo;;;crescita;IT EL FR EU27_2020;2018;2025;NOT ENOUGH INFO
+F29;finale;confronto;Nel 2025 il tasso di disoccupazione era più basso in Italia che in Svezia.;disoccupazione;IT SE;2025;2025;minimo;;;disoccupazione;IT DE PT EU27_2020;2018;2025;NOT ENOUGH INFO
+F30;finale;confronto;Nel 2025 l'Italia aveva il debito pubblico più alto in rapporto al PIL tra i Paesi del G7.;debito;IT DE FR UK US CA JP;2025;2025;massimo;;;debito;IT DE FR EU27_2020;2018;2025;NOT ENOUGH INFO
+F31;finale;punti_percentuali;Tra il 2021 e il 2025 il tasso di disoccupazione italiano si è ridotto del 35,8%.;disoccupazione;IT;2021;2025;calo;percento;35.8;disoccupazione;IT ES EL EU27_2020;2018;2025;SUPPORTS
+F32;finale;punti_percentuali;Tra il 2018 e il 2024 la disoccupazione giovanile in Italia è scesa di 11,9 punti percentuali.;disoccupazione_giovani;IT;2018;2024;calo;punti;11.9;disoccupazione_giovani;IT DE ES EU27_2020;2018;2025;SUPPORTS
+F33;finale;punti_percentuali;Dal 2020 al 2025 il tasso di occupazione italiano è aumentato di circa il 9%.;occupazione;IT;2020;2025;aumento;percento;9;occupazione;IT ES EL EU27_2020;2018;2025;SUPPORTS
+F34;finale;punti_percentuali;Tra il 2020 e il 2023 il rapporto tra debito pubblico e PIL in Italia è sceso di 20,7 punti percentuali.;debito;IT;2020;2023;calo;punti;20.7;debito;IT PT EL EU27_2020;2018;2025;SUPPORTS
+F35;finale;punti_percentuali;Tra il 2021 e il 2022 il tasso di disoccupazione giovanile italiano si è ridotto di circa il 20%.;disoccupazione_giovani;IT;2021;2022;calo;percento;20;disoccupazione_giovani;IT FR EL EU27_2020;2018;2025;SUPPORTS
+F36;finale;punti_percentuali;Tra il 2019 e il 2025 il tasso di disoccupazione giovanile italiano si è ridotto dell'8,6%.;disoccupazione_giovani;IT;2019;2025;calo;percento;8.6;disoccupazione_giovani;IT DE PT EU27_2020;2018;2025;REFUTES
+F37;finale;punti_percentuali;Dal 2018 al 2025 il tasso di occupazione italiano è aumentato del 4,6%.;occupazione;IT;2018;2025;aumento;percento;4.6;occupazione;IT DE PT EU27_2020;2018;2025;REFUTES
+F38;finale;punti_percentuali;Tra il 2021 e il 2024 il rapporto tra debito pubblico e PIL in Italia è sceso di circa 8 punti percentuali.;debito;IT;2021;2024;calo;punti;8;debito;IT FR ES EU27_2020;2018;2025;REFUTES
+F39;finale;punti_percentuali;Tra il 2022 e il 2025 il tasso di disoccupazione italiano si è ridotto del 2%.;disoccupazione;IT;2022;2025;calo;percento;2;disoccupazione;IT DE FR EU27_2020;2018;2025;REFUTES
+F40;finale;punti_percentuali;Tra il 2021 e il 2024 il tasso di occupazione italiano è cresciuto di circa 7 punti percentuali.;occupazione;IT;2021;2024;aumento;punti;7;occupazione;IT FR ES EU27_2020;2018;2025;REFUTES
+F41;finale;punti_percentuali;Tra il 2015 e il 2025 il tasso di disoccupazione italiano è sceso di 5,8 punti percentuali.;disoccupazione;IT;2015;2025;calo;punti;5.8;disoccupazione;IT FR EL EU27_2020;2018;2025;NOT ENOUGH INFO
+F42;finale;punti_percentuali;Tra il 2021 e il 2025 la disoccupazione giovanile femminile in Italia si è ridotta di circa il 30%.;disoccupazione_giovani_femminile;IT;2021;2025;calo;percento;30;disoccupazione_giovani;IT ES PT EU27_2020;2018;2025;NOT ENOUGH INFO
+F43;finale;punti_percentuali;Tra il 2020 e il 2024 il debito pubblico italiano in euro si è ridotto di circa il 13%.;debito_in_euro;IT;2020;2024;calo;percento;13;debito;IT FR PT EU27_2020;2018;2025;NOT ENOUGH INFO
+F44;finale;punti_percentuali;Tra il 2020 e il 2025 il numero di occupati in Italia è aumentato di circa il 9%.;numero_occupati;IT;2020;2025;aumento;percento;9;occupazione;IT DE EL EU27_2020;2018;2025;NOT ENOUGH INFO
+F45;finale;punti_percentuali;Tra il 2019 e il 2025 il tasso di occupazione italiano è aumentato di 4,1 punti percentuali.;occupazione;IT;2019;2025;aumento;punti;4.1;occupazione;IT FR PT EU27_2020;2020;2025;NOT ENOUGH INFO
+F46;finale;livello_variazione;Tra il 2022 e il 2024 i prezzi in Italia hanno continuato a salire.;inflazione;IT;2022;2024;aumento;livello;;inflazione;IT FR ES EU27_2020;2018;2025;SUPPORTS
+F47;finale;livello_variazione;Nel 2023 il PIL reale italiano era più alto che nel 2022.;crescita;IT;2022;2023;aumento;livello;;crescita;IT DE FR EU27_2020;2018;2025;SUPPORTS
+F48;finale;livello_variazione;Nel 2023 i prezzi in Italia sono aumentati più lentamente che nel 2022.;inflazione;IT;2022;2023;calo;ritmo;;inflazione;IT DE EL EU27_2020;2018;2025;SUPPORTS
+F49;finale;livello_variazione;Nel 2025 il PIL reale italiano è cresciuto a un ritmo più basso che nel 2024.;crescita;IT;2024;2025;calo;ritmo;;crescita;IT ES PT EU27_2020;2018;2025;SUPPORTS
+F50;finale;livello_variazione;Nel 2021 il PIL reale italiano era ancora sotto il livello del 2019.;crescita;IT;2019;2021;calo;livello;;crescita;IT FR ES EU27_2020;2018;2025;SUPPORTS
+F51;finale;livello_variazione;Nel 2023 i prezzi in Italia sono diminuiti rispetto al 2022.;inflazione;IT;2022;2023;calo;livello;;inflazione;IT FR PT EU27_2020;2018;2025;REFUTES
+F52;finale;livello_variazione;Nel 2022 il PIL reale italiano è diminuito rispetto al 2021.;crescita;IT;2021;2022;calo;livello;;crescita;IT DE EL EU27_2020;2018;2025;REFUTES
+F53;finale;livello_variazione;Nel 2025 i prezzi in Italia sono aumentati più lentamente che nel 2024.;inflazione;IT;2024;2025;calo;ritmo;;inflazione;IT ES EL EU27_2020;2018;2025;REFUTES
+F54;finale;livello_variazione;Tra il 2023 e il 2025 il PIL reale italiano si è ridotto.;crescita;IT;2023;2025;calo;livello;;crescita;IT FR EL EU27_2020;2018;2025;REFUTES
+F55;finale;livello_variazione;Nel 2025 i prezzi in Italia erano più bassi che nel 2022.;inflazione;IT;2022;2025;calo;livello;;inflazione;IT DE PT EU27_2020;2018;2025;REFUTES
+F56;finale;livello_variazione;Nel 2025 il livello dei prezzi era più basso in Italia che in Germania.;livello_prezzi;IT DE;2025;2025;calo;livello;;inflazione;IT DE FR EU27_2020;2018;2025;NOT ENOUGH INFO
+F57;finale;livello_variazione;Nel 2025 il PIL reale per abitante in Italia era più alto che nel 2022.;pil_per_abitante;IT;2022;2025;aumento;livello;;crescita;IT DE ES EU27_2020;2018;2025;NOT ENOUGH INFO
+F58;finale;livello_variazione;Nel 2025 i prezzi dei prodotti alimentari in Italia erano più alti che nel 2023.;prezzi_alimentari;IT;2023;2025;aumento;livello;;inflazione;IT ES PT EU27_2020;2018;2025;NOT ENOUGH INFO
+F59;finale;livello_variazione;Nel 2025 il PIL reale italiano era più alto che nel 2008.;crescita;IT;2008;2025;aumento;livello;;crescita;IT FR PT EU27_2020;2018;2025;NOT ENOUGH INFO
+F60;finale;livello_variazione;Nel 2023 gli stipendi in Italia sono cresciuti più lentamente dei prezzi.;stipendi;IT;2023;2023;calo;ritmo;;inflazione;IT FR EL EU27_2020;2018;2025;NOT ENOUGH INFO
+P01;prova;andamento;Tra il 2023 e il 2025 il debito pubblico italiano in rapporto al PIL è aumentato ogni anno.;debito;IT;2023;2025;aumento;;;debito;IT FR PT EU27_2020;2018;2025;SUPPORTS
+P02;prova;andamento;L'inflazione in Italia è scesa ogni anno dal 2022 al 2025.;inflazione;IT;2022;2025;calo;;;inflazione;IT FR EL EU27_2020;2018;2025;REFUTES
+P03;prova;andamento;Il tasso di occupazione femminile in Italia è cresciuto ogni anno tra il 2021 e il 2025.;occupazione_femminile;IT;2021;2025;aumento;;;occupazione;IT DE ES EU27_2020;2018;2025;NOT ENOUGH INFO
+P04;prova;confronto;Nel 2025 il tasso di disoccupazione era più basso in Italia che in Francia.;disoccupazione;IT FR;2025;2025;minimo;;;disoccupazione;IT DE FR EU27_2020;2018;2025;SUPPORTS
+P05;prova;confronto;Nel 2025 il tasso di occupazione era più alto in Italia che in Grecia.;occupazione;IT EL;2025;2025;massimo;;;occupazione;IT ES EL EU27_2020;2018;2025;REFUTES
+P06;prova;confronto;Nel 2025 l'Italia aveva la disoccupazione giovanile più alta di tutta l'Unione europea.;disoccupazione_giovani;UE;2025;2025;massimo;;;disoccupazione_giovani;IT DE FR PT EU27_2020;2018;2025;NOT ENOUGH INFO
+P07;prova;confronto;Nel 2022 l'inflazione italiana era più bassa della media dell'Unione europea.;inflazione;IT EU27_2020;2022;2022;minimo;;;inflazione;IT DE FR EU27_2020;2018;2025;SUPPORTS
+P08;prova;confronto;Nel 2023 il PIL reale italiano è cresciuto meno della media dell'Unione europea.;crescita;IT EU27_2020;2023;2023;minimo;;;crescita;IT ES FR EU27_2020;2018;2025;REFUTES
+P09;prova;confronto;Nel 2025 il debito pubblico in rapporto al PIL era più alto in Italia che in Belgio.;debito;IT BE;2025;2025;massimo;;;debito;IT FR ES EU27_2020;2018;2025;NOT ENOUGH INFO
+P10;prova;punti_percentuali;Tra il 2019 e il 2020 il rapporto tra debito pubblico e PIL in Italia è aumentato di 20,5 punti percentuali.;debito;IT;2019;2020;aumento;punti;20.5;debito;IT DE EL EU27_2020;2018;2025;SUPPORTS
+P11;prova;punti_percentuali;Tra il 2018 e il 2022 il tasso di disoccupazione italiano si è ridotto del 2,5%.;disoccupazione;IT;2018;2022;calo;percento;2.5;disoccupazione;IT ES PT EU27_2020;2018;2025;REFUTES
+P12;prova;punti_percentuali;Tra il 2021 e il 2025 il tasso di disoccupazione nel Mezzogiorno è sceso di 5 punti percentuali.;disoccupazione_mezzogiorno;IT;2021;2025;calo;punti;5;disoccupazione;IT FR PT EU27_2020;2018;2025;NOT ENOUGH INFO
+P13;prova;livello_variazione;Nel 2020 i prezzi in Italia sono leggermente diminuiti rispetto al 2019.;inflazione;IT;2019;2020;calo;livello;;inflazione;IT DE FR EU27_2020;2018;2025;SUPPORTS
+P14;prova;livello_variazione;Nel 2022 il PIL reale italiano è cresciuto a un ritmo più alto che nel 2021.;crescita;IT;2021;2022;aumento;ritmo;;crescita;IT FR ES EU27_2020;2018;2025;REFUTES
+P15;prova;livello_variazione;Nel 2025 il PIL italiano era più alto di quello spagnolo.;pil_in_euro;IT ES;2025;2025;aumento;livello;;crescita;IT DE ES EU27_2020;2018;2025;NOT ENOUGH INFO

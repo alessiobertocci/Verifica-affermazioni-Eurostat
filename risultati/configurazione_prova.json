@@ -1,0 +1,10 @@
+{
+  "data": "2026-12-27T16:03:19",
+  "gruppo": "prova",
+  "modello": "google/gemma-4-31b-it",
+  "fornitore": "primeintellect/fp8",
+  "temperatura": 0,
+  "seed": 42,
+  "max_token": 500,
+  "istruzioni": "Devi giudicare un'affermazione usando solo le evidenze fornite.\nNon usare conoscenze esterne, anche se conosci la risposta.\n\nScegli una di queste etichette:\n- SUPPORTS: le evidenze dimostrano che l'affermazione è vera.\n- REFUTES: le evidenze dimostrano che l'affermazione è falsa.\n- NOT ENOUGH INFO: le evidenze non bastano per decidere.\n\nRispondi in JSON con due campi, in questo ordine: \"explanation\" (prima\nconfronta l'affermazione con le evidenze, in breve e in italiano) e \"answer\"\n(poi scegli l'etichetta)."
+}

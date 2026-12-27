@@ -1,0 +1,12 @@
+# File creati da Python e dagli strumenti di controllo
+__pycache__/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+
+# Chiavi: non vanno mai pubblicate
+.env
+
+# File temporanei di Office
+~$*

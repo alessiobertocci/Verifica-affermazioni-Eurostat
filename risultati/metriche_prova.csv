@@ -1,0 +1,9 @@
+misura,gruppo_misura,casi,corrette,accuratezza,minimo_95,massimo_95
+totale,tutti i casi,15,14,0.933,0.702,0.988
+etichetta,SUPPORTS,5,5,1.0,0.566,1.0
+etichetta,REFUTES,5,4,0.8,0.376,0.964
+etichetta,NOT ENOUGH INFO,5,5,1.0,0.566,1.0
+forma,andamento,3,3,1.0,0.438,1.0
+forma,confronto,6,6,1.0,0.61,1.0
+forma,punti_percentuali,3,2,0.667,0.208,0.939
+forma,livello_variazione,3,3,1.0,0.438,1.0
